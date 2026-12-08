@@ -47,7 +47,7 @@ I enjoy taking features from architecture and technology selection through imple
 ## 💼 Featured Projects
 
 ### 🎓 [Full-Stack LMS Platform](https://github.com/Youssef-Ahmed-Zahran/LMS-Platform-Next.js)
-[Live Demo](https://lms-platform-next-js.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Site-2ea44f?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yNCAyMi41MjVIMGwxMi0yMS4wNSAxMiAyMS4wNXoiLz48L3N2Zz4%3D)](https://lms-platform-next-js.vercel.app/)
 
 A full-stack Learning Management System featuring course management, student enrollment, lesson progress tracking, and secure video uploads.
 
