@@ -1,113 +1,106 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=⚡%20Full%20Stack%20Developer%20⚡&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=22&animation=fadeIn" width="100%" alt="Youssef Ahmed Zahran - Full-Stack Developer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=MERN+%26+PERN+Stack+Developer;React.js+%7C+Next.js+%7C+Node.js;React+Native+%7C+Expo;MongoDB+%7C+PostgreSQL+%7C+Prisma;Building+Scalable+Web+Applications;Payment+Integration+%7C+Real-Time+Apps" />
+<a href="https://github.com/Youssef-Ahmed-Zahran">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=Full-Stack+Developer+%7C+MERN+%26+PERN;Multi-Talented+Developer+%7C+Web+%26+Mobile;React.js+%7C+Next.js+%7C+Node.js+%7C+React+Native;Feature-Based+Architecture+%26+Clean+Code;PostgreSQL+%7C+MongoDB+%7C+Prisma;Real-Time+Apps+%7C+Payments+%7C+Secure+Auth" alt="Typing animation: Full-Stack Developer, Multi-Talented Developer, React, Next.js, Node.js, React Native" />
+</a>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/youssef-zahran-9a8718280/)
+[![Email](https://img.shields.io/badge/Email-youssefzahran480%40gmail.com-D14836?style=for-the-badge)](mailto:youssefzahran480@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B20%201221237814-25D366?style=for-the-badge)](https://wa.me/201221237814)
 
 </div>
 
 ---
 
-# 💫 About Me
+## About Me
 
-I'm a Full-Stack Developer with 2 years of hands-on experience specializing in MERN and PERN stacks, with a focus on building scalable web and mobile applications.
+I'm a **Full-Stack Developer** who builds complete web and mobile products, from the database and API to the interface the user touches. I work across the **MERN** and **PERN** stacks with **React.js**, **Next.js**, **React Native (Expo)**, **Node.js / Express**, **PostgreSQL** and **MongoDB**.
 
-My core technologies include React.js, React Native, Node.js, Express.js, MongoDB, PostgreSQL, and Prisma. I have strong experience in RESTful API development, system architecture, authentication and authorization (JWT, RBAC), database design, and modern state management with Redux Toolkit, React Query, Zustand, Recoil, and Context API.
+What I focus on:
 
-I build high-performance applications with real-time functionality, optimized database architectures, and third-party integrations such as payment gateways. My projects include full-stack e-commerce platforms with inventory and order management, social networking applications with real-time messaging, and CMS platforms with rich-text editing, authentication, and role-based access control.
+- **Feature-based architecture:** code organized by feature so projects stay readable, testable, and easy to extend.
+- **Real-time systems:** live tracking, chat, and notifications with Socket.io.
+- **Payments & media:** Stripe and PayPal checkout, plus direct-to-cloud uploads (AWS S3, Cloudinary).
+- **Secure, reliable backends:** JWT and cookie-based auth, role-based access control, and ACID transactions that keep data consistent under concurrent requests.
+- **Smooth, performant UIs:** TanStack Query, Redux Toolkit, and Zustand for state, with lazy loading and caching where it counts.
 
-I enjoy building complete systems from frontend interfaces and mobile applications to backend APIs, databases, real-time services, and production-ready features.
+I like owning a feature end to end: schema, API, UI, and the details that make it feel finished.
 
 ---
 
-## 🌐 Connect With Me
+## Featured Projects
+
+| Project | What it does | Tech |
+| :-- | :-- | :-- |
+| **[LMS Platform](https://github.com/Youssef-Ahmed-Zahran/LMS-Platform-Next.js)** ([Live Demo](https://lms-platform-next-js.vercel.app/)) <br/> *Next.js* | A full-stack learning platform: instructors build and sell video courses, students enroll, learn, and track progress. Videos up to 5 GB upload straight to S3, and payments are handled through Stripe with verified webhooks. | Next.js 16, React 19, TypeScript, PostgreSQL, Prisma, Stripe, AWS S3, Better Auth, Arcjet, Tailwind CSS |
+| **[Talabat Clone](https://github.com/Youssef-Ahmed-Zahran/Talabat-Clone)** <br/> *Web + Mobile* | A food-delivery ecosystem: one API, two React web portals (admin and store owner), and two React Native apps (customer and driver). Real-time dispatch and live tracking, delivery-zone geofencing, a multi-tenant database, and wallet ledgers. | React, React Native (Expo), Node.js, Express, PostgreSQL / PostGIS, Prisma, Socket.io |
+| **[Luxury Stay](https://github.com/Youssef-Ahmed-Zahran/Hotel-Booking)** <br/> *PERN* | A hotel, apartment, and room booking platform with transaction-safe availability checks that prevent double bookings, PayPal checkout, reviews, and an admin analytics dashboard. | React, TypeScript, Redux Toolkit, Express, PostgreSQL, Prisma |
+| **[E-Shop](https://github.com/Youssef-Ahmed-Zahran/E-Shop)** <br/> *MERN* | An e-commerce storefront with an inventory back office for suppliers, purchase invoices, and orders. MongoDB transactions keep stock and orders consistent. | React 19, TanStack Query, Express, MongoDB, PayPal |
+| **[LinkedIn Clone](https://github.com/Youssef-Ahmed-Zahran/Linkedin-Clone)** <br/> *MERN* | A professional networking app with profiles, a connection-based feed, notifications, and real-time chat with presence and read receipts. | React, Socket.IO, Express, MongoDB, TanStack Query |
+
+---
+
+## Tech Stack
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,bootstrap,vite&perline=10" alt="Frontend technologies" />
+</p>
+
+**Mobile**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,expo&perline=10" alt="React Native and Expo" />
+  <br/>
+  <sub>React Native · Expo · Expo Router · NativeWind</sub>
+</p>
+
+**Backend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,socketio&perline=10" alt="Backend technologies" />
+</p>
+
+**Databases & ORMs**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma&perline=10" alt="Databases and ORMs" />
+  <br/>
+  <sub>PostgreSQL · PostGIS · MongoDB · Prisma · Mongoose</sub>
+</p>
+
+**Tools & Testing**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel,vitest&perline=10" alt="Tools" />
+</p>
+
+**Also working with:** Redux Toolkit · TanStack Query · Zustand · Recoil · React Hook Form · Zod · JWT · Stripe · PayPal · AWS S3 · Cloudinary · Three.js
+
+---
+
+## Education
+
+- **B.Sc. in Computer Science**, Beni-Suef University (2022 – 2026)
+- **MERN Stack Development**, ITI: 90-hour intensive program, 100% evaluation score
+
+---
+
+## Let's Connect
+
+I'm open to Full-Stack, Frontend, React Native, and Backend opportunities.
+
+- **LinkedIn:** [youssef-zahran](https://www.linkedin.com/in/youssef-zahran-9a8718280/)
+- **Email:** [youssefzahran480@gmail.com](mailto:youssefzahran480@gmail.com)
+- **WhatsApp:** [+20 1221237814](https://wa.me/201221237814)
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/youssef-zahran-9a8718280/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:youssefzahran480@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](https://wa.me/201221237814)
-[![Phone](https://img.shields.io/badge/📞%20+20%201221237814-0A66C2?style=for-the-badge)](tel:+201221237814)
+<sub>Thanks for stopping by.</sub>
 
 </div>
-
----
-
-## 💻 Tech Stack
-
-### 🎨 Frontend
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DFE1)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
----
-
-### ⚙️ State Management & Forms
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react-query&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
-![Recoil](https://img.shields.io/badge/Recoil-3578E5?style=for-the-badge)
-![Context API](https://img.shields.io/badge/Context%20API-React-61DAFB?style=for-the-badge)
-
----
-
-### 🛠 Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=61DAFB)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-
----
-
-### 🗄 Database & ORM
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-
----
-
-### 🔧 Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Youssef-Ahmed-Zahran&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Youssef-Ahmed-Zahran&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Youssef-Ahmed-Zahran&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Youssef-Ahmed-Zahran&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS"/>
-
-</div>
-
----
-
-<!-- Proudly created with ❤️ -->
