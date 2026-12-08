@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=48&fontColor=58a6ff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%2C%20Mobile%20%26%20Backend&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=48&fontColor=58a6ff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%2C%20Mobile%20%26%20Backend&descAlignY=58&descSize=17" width="100%" alt="Youssef Ahmed Zahran - Full-Stack Developer"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+MERN+%26+PERN;React.js+%7C+Next.js+%7C+React+Native;Feature-Based+%26+Modular+Architecture;Multi-Tenant+Systems;Real-Time+Applications+%7C+Payments+%7C+Secure+Auth" alt="Typing SVG" />
@@ -9,13 +8,13 @@
 
 <p>
   <a href="https://www.linkedin.com/in/youssef-zahran-9a8718280/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:youssefzahran480@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://wa.me/201221237814">
-    <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+    <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
@@ -25,11 +24,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack Developer with 2 years of experience**, building web and mobile applications using the MERN and PERN stacks.
+I'm a **Full-Stack Developer** building web and mobile applications with the MERN and PERN stacks.
 
 I work with **React.js, Next.js, React Native, Node.js, and Express.js**, with a focus on scalable backend systems, feature-based architecture, multi-tenant applications, and real-time experiences.
 
-I enjoy taking projects from architecture and technology selection to implementation, integration, and deployment.
+I enjoy taking features from architecture and technology selection through implementation and integration, owning them end to end.
 
 ---
 
@@ -86,38 +85,38 @@ A social networking application featuring user profiles, posts, connections, not
 
 ### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,bootstrap,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,bootstrap,vite" alt="Frontend technologies" />
 </p>
 
 ### Mobile Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://skillicons.dev/icons?i=react" alt="React" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 </p>
 
 ### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" alt="Socket.IO" />
 </p>
 
 ### Databases & ORM
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="Databases and ORMs" />
 </p>
 
 ### State Management & Data Fetching
 <p>
-  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand" />
 </p>
 
 ### Tools & Testing
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel" alt="Tools" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
 
 ### Architecture, Integrations & Security
@@ -142,15 +141,15 @@ I'm open to opportunities in **Full-Stack Development, Frontend Development, and
 
 <p align="center">
   <a href="mailto:youssefzahran480@gmail.com">
-    <img src="https://img.shields.io/badge/Email-youssefzahran480%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-youssefzahran480%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/youssef-zahran-9a8718280/">
-    <img src="https://img.shields.io/badge/LinkedIn-Youssef_Zahran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Youssef_Zahran-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
 </p>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:000000&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:000000&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
