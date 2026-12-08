@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Youssef-Ahmed-Zahran/Youssef-Ahmed-Zahran/main/assets/banner.svg" width="100%" alt="Youssef Ahmed Zahran - Full-Stack Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=⚡%20Full%20Stack%20Developer%20⚡&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+MERN+%26+PERN;React.js+%7C+Next.js+%7C+React+Native;Feature-Based+%26+Modular+Architecture;Multi-Tenant+Systems;Real-Time+Applications+%7C+Payments+%7C+Secure+Auth" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%7C+MERN+%26+PERN;React.js+%7C+Next.js+%7C+React+Native;Feature-Based+%26+Modular+Architecture;Multi-Tenant+Systems;Node.js+%7C+PostgreSQL+%7C+MongoDB;Real-Time+Apps+%7C+Payments+%7C+Secure+Auth" alt="Typing animation of my skills" />
 
 <p>
   <a href="https://www.linkedin.com/in/youssef-zahran-9a8718280/">
