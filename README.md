@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d1117,60:161b22,100:21262d&height=220&section=header&text=Youssef%20Ahmed%20Zahran&fontSize=48&fontColor=58a6ff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%2C%20Mobile%20%26%20Backend&descAlignY=58&descSize=17" width="100%" alt="Youssef Ahmed Zahran - Full-Stack Developer"/>
+<img src="https://raw.githubusercontent.com/Youssef-Ahmed-Zahran/Youssef-Ahmed-Zahran/main/assets/banner.svg" width="100%" alt="Youssef Ahmed Zahran - Full-Stack Developer"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+%7C+MERN+%26+PERN;React.js+%7C+Next.js+%7C+React+Native;Feature-Based+%26+Modular+Architecture;Multi-Tenant+Systems;Real-Time+Applications+%7C+Payments+%7C+Secure+Auth" alt="Typing SVG" />
@@ -147,9 +147,3 @@ I'm open to opportunities in **Full-Stack Development, Frontend Development, and
     <img src="https://img.shields.io/badge/LinkedIn-Youssef_Zahran-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
 </p>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:000000&height=100&section=footer" width="100%" alt="Footer" />
-
-</div>
